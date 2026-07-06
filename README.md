@@ -22,6 +22,8 @@ I'm a 23 year old self-taught software developer and hobbyist modder from Amster
 
 ![DaXcess' GitHub stats](https://gh-stats.daxcess.io/api?username=daxcess&show_icons=true&theme=transparent&border_color=30363d)
 
+![DaXcess' GitHub languages](https://gh-stats.daxcess.io/api/top-langs?username=daxcess&langs_count=5&theme=transparent&border_color=30363d&exclude_repo=RepoXR-Unity,LCVR-Unity&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR)
+
 ## Languages / Tools
 ![My Skills](https://skillicons.dev/icons?i=unity,cs,rust,ts,js,html,css,tailwind,nodejs,docker,git,linux,react,rider,vscode)
 
